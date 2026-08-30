@@ -1,0 +1,376 @@
+{
+  "ka": {
+    "char": "ka",
+    "type": "consonant",
+    "group": "velar"
+  },
+  "kha": {
+    "char": "kha",
+    "type": "consonant",
+    "group": "velar"
+  },
+  "ga": {
+    "char": "ga",
+    "type": "consonant",
+    "group": "velar"
+  },
+  "gha": {
+    "char": "gha",
+    "type": "consonant",
+    "group": "velar"
+  },
+  "ṅa": {
+    "char": "ṅa",
+    "type": "consonant",
+    "group": "velar"
+  },
+  "ca": {
+    "char": "ca",
+    "type": "consonant",
+    "group": "palatal"
+  },
+  "cha": {
+    "char": "cha",
+    "type": "consonant",
+    "group": "palatal"
+  },
+  "ja": {
+    "char": "ja",
+    "type": "consonant",
+    "group": "palatal"
+  },
+  "jha": {
+    "char": "jha",
+    "type": "consonant",
+    "group": "palatal"
+  },
+  "ña": {
+    "char": "ña",
+    "type": "consonant",
+    "group": "palatal"
+  },
+  "ṭa": {
+    "char": "ṭa",
+    "type": "consonant",
+    "group": "retroflex"
+  },
+  "tha": {
+    "char": "tha",
+    "type": "consonant",
+    "group": "retroflex"
+  },
+  "ḍa": {
+    "char": "ḍa",
+    "type": "consonant",
+    "group": "retroflex"
+  },
+  "ṇa": {
+    "char": "ṇa",
+    "type": "consonant",
+    "group": "retroflex"
+  },
+  "ta": {
+    "char": "ta",
+    "type": "consonant",
+    "group": "dental"
+  },
+  "da": {
+    "char": "da",
+    "type": "consonant",
+    "group": "dental"
+  },
+  "dha": {
+    "char": "dha",
+    "type": "consonant",
+    "group": "dental"
+  },
+  "na": {
+    "char": "na",
+    "type": "consonant",
+    "group": "dental"
+  },
+  "pa": {
+    "char": "pa",
+    "type": "consonant",
+    "group": "labial"
+  },
+  "ba": {
+    "char": "ba",
+    "type": "consonant",
+    "group": "labial"
+  },
+  "bha": {
+    "char": "bha",
+    "type": "consonant",
+    "group": "labial"
+  },
+  "ma": {
+    "char": "ma",
+    "type": "consonant",
+    "group": "labial"
+  },
+  "ya": {
+    "char": "ya",
+    "type": "consonant",
+    "group": "semivowel"
+  },
+  "ra": {
+    "char": "ra",
+    "type": "consonant",
+    "group": "semivowel"
+  },
+  "la": {
+    "char": "la",
+    "type": "consonant",
+    "group": "semivowel"
+  },
+  "va": {
+    "char": "va",
+    "type": "consonant",
+    "group": "semivowel"
+  },
+  "śa": {
+    "char": "śa",
+    "type": "consonant",
+    "group": "sibilant"
+  },
+  "ṣa": {
+    "char": "ṣa",
+    "type": "consonant",
+    "group": "sibilant"
+  },
+  "sa": {
+    "char": "sa",
+    "type": "consonant",
+    "group": "sibilant"
+  },
+  "ha": {
+    "char": "ha",
+    "type": "consonant",
+    "group": "aspirate"
+  },
+  "vokal_a": {
+    "char": "a",
+    "type": "vowel_independent"
+  },
+  "vokal_ā": {
+    "char": "ā",
+    "type": "vowel_independent"
+  },
+  "vokal_i": {
+    "char": "i",
+    "type": "vowel_independent"
+  },
+  "vokal_ī": {
+    "char": "ī",
+    "type": "vowel_independent"
+  },
+  "vokal_u": {
+    "char": "u",
+    "type": "vowel_independent"
+  },
+  "vokal_ū": {
+    "char": "ū",
+    "type": "vowel_independent"
+  },
+  "vokal_e": {
+    "char": "e",
+    "type": "vowel_independent"
+  },
+  "vokal_o": {
+    "char": "o",
+    "type": "vowel_independent"
+  },
+  "vokal_ai": {
+    "char": "ai",
+    "type": "vowel_independent"
+  },
+  "vokal_au": {
+    "char": "au",
+    "type": "vowel_independent"
+  },
+  "diakritik_ā": {
+    "char": "ā",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_i": {
+    "char": "i",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_ī": {
+    "char": "ī",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_u": {
+    "char": "u",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_ū": {
+    "char": "ū",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_e": {
+    "char": "e",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_o": {
+    "char": "o",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_ai": {
+    "char": "ai",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "diakritik_au": {
+    "char": "au",
+    "type": "vowel_sign",
+    "replaces": "a"
+  },
+  "pasangan_ka": {
+    "char": "k",
+    "type": "conjunct",
+    "base": "ka"
+  },
+  "pasangan_ga": {
+    "char": "g",
+    "type": "conjunct",
+    "base": "ga"
+  },
+  "pasangan_ja": {
+    "char": "j",
+    "type": "conjunct",
+    "base": "ja"
+  },
+  "pasangan_ña": {
+    "char": "ñ",
+    "type": "conjunct",
+    "base": "ña"
+  },
+  "pasangan_ṭa": {
+    "char": "ṭ",
+    "type": "conjunct",
+    "base": "ṭa"
+  },
+  "pasangan_ṇa": {
+    "char": "ṇ",
+    "type": "conjunct",
+    "base": "ṇa"
+  },
+  "pasangan_ta": {
+    "char": "t",
+    "type": "conjunct",
+    "base": "ta"
+  },
+  "pasangan_tha": {
+    "char": "th",
+    "type": "conjunct",
+    "base": "tha"
+  },
+  "pasangan_da": {
+    "char": "d",
+    "type": "conjunct",
+    "base": "da"
+  },
+  "pasangan_dha": {
+    "char": "dh",
+    "type": "conjunct",
+    "base": "dha"
+  },
+  "pasangan_na": {
+    "char": "n",
+    "type": "conjunct",
+    "base": "na"
+  },
+  "pasangan_pa": {
+    "char": "p",
+    "type": "conjunct",
+    "base": "pa"
+  },
+  "pasangan_pha": {
+    "char": "ph",
+    "type": "conjunct",
+    "base": "pha"
+  },
+  "pasangan_bha": {
+    "char": "bh",
+    "type": "conjunct",
+    "base": "bha"
+  },
+  "pasangan_ma": {
+    "char": "m",
+    "type": "conjunct",
+    "base": "ma"
+  },
+  "pasangan_ya": {
+    "char": "y",
+    "type": "conjunct",
+    "base": "ya"
+  },
+  "pasangan_ra": {
+    "char": "r",
+    "type": "conjunct",
+    "base": "ra"
+  },
+  "pasangan_va": {
+    "char": "v",
+    "type": "conjunct",
+    "base": "va"
+  },
+  "pasangan_sa": {
+    "char": "s",
+    "type": "conjunct",
+    "base": "sa"
+  },
+  "pasangan_śa": {
+    "char": "ś",
+    "type": "conjunct",
+    "base": "śa"
+  },
+  "pasangan_ṣa": {
+    "char": "ṣ",
+    "type": "conjunct",
+    "base": "ṣa"
+  },
+  "pasangan_ṛa": {
+    "char": "ṛ",
+    "type": "conjunct",
+    "base": "ṛa"
+  },
+  "virama": {
+    "char": "",
+    "type": "killer",
+    "note": "mematikan vokal a"
+  },
+  "anusvara": {
+    "char": "ṃ",
+    "type": "marker",
+    "note": "nasalisasi"
+  },
+  "ṃa": {
+    "char": "ṃ",
+    "type": "marker",
+    "note": "anusvara menyatu aksara"
+  },
+  "visarga": {
+    "char": "ḥ",
+    "type": "marker",
+    "note": "h aspirasi"
+  },
+  "danda": {
+    "char": "|",
+    "type": "punctuation",
+    "note": "pemisah bait"
+  },
+  "unknown": {
+    "char": "?",
+    "type": "unknown"
+  }
+}
